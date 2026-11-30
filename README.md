@@ -1,4 +1,19 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Noto+Serif&pause=500&color=FFFFFF&repeat=false&&size=29&lines=Hi!+I'm+Danilo+Moura)](https://git.io/typing-svg)
+<a href="https://git.io/typing-svg">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://readme-typing-svg.demolab.com?font=Noto+Serif&pause=500&color=F0F6FC&repeat=false&size=29&lines=Hi!+I'm+Danilo+Moura"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://readme-typing-svg.demolab.com?font=Noto+Serif&pause=500&color=1F2328&repeat=false&size=29&lines=Hi!+I'm+Danilo+Moura"
+    />
+    <img
+      alt="Typing SVG"
+      src="https://readme-typing-svg.demolab.com?font=Noto+Serif&pause=500&color=1F2328&repeat=false&size=29&lines=Hi!+I'm+Danilo+Moura"
+    />
+  </picture>
+</a>
 
 - I am currently pursuing a degree in Information Systems at Universidade Federal Fluminense
 - How to reach me: me@danilomoura.dev.br
