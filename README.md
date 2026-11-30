@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Roboto&pause=500&color=FFFFFF&size=29&lines=Hi!+I'm+Danilo+Moura+:\))](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Noto+Serif&pause=500&color=FFFFFF&size=29&lines=Hi!+I'm+Danilo+Moura+:\))](https://git.io/typing-svg)
 
 - I am currently pursuing a degree in Information Systems at Universidade Federal Fluminense
 - How to reach me: me@danilomoura.dev.br
@@ -8,7 +8,7 @@
 #### Connect with me: 
 [![Instagram](https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/danilosmoura_) 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danilosantos-moura/) 
-[![Gmail](https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:me@danilomoura.dev.br)
+[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:me@danilomoura.dev.br)
 
 <br>
 <details>
