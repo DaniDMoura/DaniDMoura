@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Noto+Serif&pause=500&color=FFFFFF&size=29&lines=Hi!+I'm+Danilo+Moura+:\))](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Noto+Serif&pause=500&color=FFFFFF&repeat=false&&size=29&lines=Hi!+I'm+Danilo+Moura)](https://git.io/typing-svg)
 
 - I am currently pursuing a degree in Information Systems at Universidade Federal Fluminense
 - How to reach me: me@danilomoura.dev.br
